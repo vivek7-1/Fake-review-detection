@@ -1,0 +1,28 @@
+{
+  "accuracy": 0.901397995793641,
+  "precision": 0.9014000678554008,
+  "recall": 0.901397995793641,
+  "f1": 0.9013979142979617,
+  "confusion_matrix": [
+    [
+      3646,
+      394
+    ],
+    [
+      403,
+      3640
+    ]
+  ],
+  "trained_at": "2026-11-27T21:56:06.695249+00:00",
+  "n_train": 32329,
+  "n_test": 8083,
+  "test_size": 0.2,
+  "random_state": 42,
+  "stratify": true,
+  "label_mapping": {
+    "0": "Computer Generated",
+    "1": "Original"
+  },
+  "architecture": "tfidf_processed_text + 12_raw_numeric_features + StandardScaler + LogisticRegression",
+  "note": "These scores are from the corrected leakage-free pipeline. They are not the old 0.91 TF-IDF row in Notebooks/progress_log.csv, which used a different experiment and fit transforms on all rows."
+}
